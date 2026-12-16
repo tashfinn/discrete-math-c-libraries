@@ -10,6 +10,11 @@ Two small C libraries written for **CSE106 – Discrete Mathematics** (East West
 | `graphTheory.h` / `graphTheory.c` | `createGraph`, `createAdjacencyMatrix`, `printDegree` |
 | `main.c` | Test program that calls every function |
 
+## Documents
+
+- [Project report](docs/2022-3-60-034_CSE106_Report.pdf)
+- [User manual](docs/2022-3-60-034_CSE106_UserManual.pdf)
+
 ## Build and run
 
 ```
