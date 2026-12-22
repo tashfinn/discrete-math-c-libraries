@@ -1,6 +1,6 @@
 /*
  * graphTheory.h
- * Random-graph library for CSE106 (Discrete Mathematics).
+ * Random-graph library for discrete mathematics.
  * Author : Miftahul Islam Tashfin (2022-3-60-034)
  *
  * Nodes are numbered 0, 1, ..., N-1. Every edge is chosen at random,

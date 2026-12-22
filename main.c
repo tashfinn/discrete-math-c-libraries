@@ -168,7 +168,7 @@ static void testInvalid(void)
 
 int main(int argc, char *argv[])
 {
-    printf("Student ID: 2022-3-60-034 | Miftahul Islam Tashfin | CSE106\n\n");
+    printf("Author: Miftahul Islam Tashfin\n\n");
 
     const char *only = (argc > 1) ? argv[1] : "all";
     int all = strcmp(only, "all") == 0;

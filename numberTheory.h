@@ -1,6 +1,6 @@
 /*
  * numberTheory.h
- * Number-theory library for CSE106 (Discrete Mathematics).
+ * Number-theory library for discrete mathematics.
  * Author : Miftahul Islam Tashfin (2022-3-60-034)
  *
  * Declares four functions. Bodies are in numberTheory.c.

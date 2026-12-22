@@ -1,8 +1,8 @@
 # Discrete Math C Libraries
 
-Two small C libraries written for **CSE106 – Discrete Mathematics** (East West University, Fall 2026).
+Two small C libraries for discrete mathematics.
 
-**Author:** Miftahul Islam Tashfin (2022-3-60-034)
+**Author:** Miftahul Islam Tashfin
 
 | File | Contents |
 |------|----------|
@@ -12,8 +12,8 @@ Two small C libraries written for **CSE106 – Discrete Mathematics** (East West
 
 ## Documents
 
-- [Project report](docs/2022-3-60-034_CSE106_Report.pdf)
-- [User manual](docs/2022-3-60-034_CSE106_UserManual.pdf)
+- [Project report](docs/Report.pdf)
+- [User manual](docs/UserManual.pdf)
 
 ## Build and run
 
